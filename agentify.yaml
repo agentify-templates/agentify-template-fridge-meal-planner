@@ -1,0 +1,15 @@
+# Agentify starter: Fridge-to-dinner meal planner (https://agentify.fyi/templates/fridge-meal-planner)
+# runsOn: agentcore
+# channels: embed
+# The system prompt is filled in by Agentify when you create the project from the template.
+version: "1"
+name: "Fridge-to-dinner meal planner"
+framework: langchain
+config:
+  agentSlug: fridge-meal-planner
+model:
+  provider: bedrock-default
+  modelId: us.anthropic.claude-haiku-4-5-20251001-v1:0
+prompts:
+  human.template: ""
+  system: ""
